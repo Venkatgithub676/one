@@ -1,8 +1,8 @@
 trigger:
-- master
+- main
 
 pool:
-  name: new-pool
+  name: my-agent
 
 steps:
 - script: echo "hello venkatesh! Welcome to azure devops pipeline scripting!"
