@@ -5,13 +5,7 @@ pool:
   name: new-pool
 
 steps:
-- task: Maven@4
-  inputs:
-    mavenPomFile: 'pom.xml'
-    publishJUnitResults: true
-    testResultsFiles: '**/surefire-reports/TEST-*.xml'
-    javaHomeOption: 'JDKVersion'
-    mavenVersionOption: 'Default'
-    mavenAuthenticateFeed: false
-    effectivePomSkip: false
-    sonarQubeRunAnalysis: false
+- script: echo "hello venkatesh! Welcome to azure devops pipeline scripting!"
+  displayName: "Stage-1"
+- script: echo "Thanks for joining and all the best for your continuous learning!"
+  displayName: "Stage-2"
