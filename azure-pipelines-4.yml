@@ -39,6 +39,8 @@ steps:
 
 - task: CmdLine@2
   inputs:
-    script: 'docker run -itd --name my-azure-cont-1 -p 1234:8080 venkatgithub676/azure-repo:v1'
+    script: 'docker run -itd --name my-azure-cont-1 -p 1234:8080 venkatesh676/azure-repo:v1'
+    
   displayName: "Docker container Build Creation stage" 
+
 
