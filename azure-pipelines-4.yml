@@ -26,4 +26,13 @@ steps:
     sonarQubeRunAnalysis: false
   displayName: "Maven Build stage"
 
-  
+- task: CmdLine@2
+  inputs:
+    script: 'docker build -t venkatesh676/azure-repo:v1'
+
+- task: Docker@2
+  inputs:
+    containerRegistry: 'venkatesh676/azure-repo'
+    tags: 'v1'
+    command: 'push'
+    service-connection: 'my-docker-info'
