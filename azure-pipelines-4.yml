@@ -32,7 +32,9 @@ steps:
 
 - task: Docker@2
   inputs:
-    containerRegistry: 'venkatesh676/azure-repo'
+    containerRegistry: 'my-docker-info'
     tags: 'v1'
     command: 'push'
-    service-connection: 'my-docker-info'
+    repository: 'venkatesh676/azure-repo'
+
+
