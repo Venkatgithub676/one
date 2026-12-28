@@ -28,7 +28,7 @@ steps:
 
 - task: CmdLine@2
   inputs:
-    script: 'docker build -t venkatesh676/azure-repo:v1'
+    script: 'docker build -t venkatesh676/azure-repo:v1 .'
 
 - task: Docker@2
   inputs:
